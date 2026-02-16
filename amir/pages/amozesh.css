@@ -1,0 +1,96 @@
+/* 
+    استایل صفحه منابع پایتون
+    تم سبز نئونی + طراحی متفاوت از صفحه مسیر
+*/
+
+/* پس‌زمینه متفاوت ولی هماهنگ */
+body {
+    direction: rtl;
+    text-align: right;
+    background: linear-gradient(180deg, #001a12, #00251a, #003322);
+    background-size: 300% 300%;
+    animation: bgMove 12s infinite alternate;
+    color: #eafff5;
+}
+
+/* انیمیشن پس‌زمینه */
+@keyframes bgMove {
+    0% {
+        background-position: top left;
+    }
+
+    100% {
+        background-position: bottom right;
+    }
+}
+
+/* هدر صفحه */
+.res-header {
+    text-align: center;
+    padding: 35px 15px;
+    background: rgba(0, 255, 170, 0.07);
+    border-bottom: 1px solid rgba(0, 255, 170, 0.25);
+    backdrop-filter: blur(10px);
+}
+
+.res-header h1 {
+    font-size: 1.9rem;
+    color: #00ff9d;
+    text-shadow: 0 0 15px #00ff9d;
+}
+
+.res-header p {
+    opacity: 0.85;
+    margin-top: 8px;
+}
+
+/* باکس‌های دسته‌بندی */
+.res-container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.res-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 255, 170, 0.35);
+    box-shadow: 0 0 15px rgba(0, 255, 170, 0.25);
+    transition: 0.3s;
+}
+
+/* افکت هاور */
+.res-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px #00ff9d;
+}
+
+/* عنوان دسته */
+.res-box h2 {
+    color: #00ff9d;
+    margin-bottom: 10px;
+}
+
+/* لینک‌ها */
+.res-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.res-box li {
+    margin: 8px 0;
+}
+
+.res-box a {
+    color: #aaffdd;
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+
+.res-box a:hover {
+    color: #00ff9d;
+}

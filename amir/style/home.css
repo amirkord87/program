@@ -1,0 +1,59 @@
+@font-face {
+    font-family: "Vazir";
+    src: url("https://cdn.fontcdn.ir/Font/Persian/Vazir/Vazir.ttf");
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Vazir";
+    background: #05070f;
+    color: #fff;
+    direction: rtl;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*هدر*/
+.hero {
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.title {
+    font-size: 2rem;
+    color: #00eaff;
+    text-shadow: 0 0 12px #00eaff;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/*بدنه*/
+.paths-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+/*کارت ها*/
+.path-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: 0.25s;
+}
+
+/*انیمیشن کارت ها*/
+.path-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px #00eaff;
+}
